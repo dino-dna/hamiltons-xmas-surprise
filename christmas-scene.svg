@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 260" fill="none">
+<defs>
+ <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#173f39"/><stop offset="1" stop-color="#396653"/></linearGradient>
+ <radialGradient id="glow"><stop stop-color="#ffdc87" stop-opacity=".4"/><stop offset="1" stop-color="#ffdc87" stop-opacity="0"/></radialGradient>
+ <pattern id="snow" width="119" height="83" patternUnits="userSpaceOnUse"><circle cx="15" cy="24" r="1.5" fill="#e7e9db" opacity=".6"/><circle cx="78" cy="62" r="1" fill="#e7e9db" opacity=".4"/></pattern>
+ <g id="fir"><path d="M-4 0H4V-100H-4" fill="#705642"/><path d="M0-164-40-104H-25L-55-60H-34L-68-8H68L34-60H55L25-104H40Z" fill="#204b3e"/><path d="m0-164-18 28 18-7 17 7Zm-28 85-12 19h19l-6-6 24 5-12-11Zm-14 45-18 26h26l-10-8 29 4-9-12Z" fill="#edf0dd"/></g>
+ <g id="present"><rect width="36" height="28" rx="2" fill="currentColor"/><path d="M15 0h6v28h-6zM0 8h36v5H0z" fill="#e4c77d"/><path d="M18 0C-1-12 7-19 18 0c15-18 24-12 0 0Z" stroke="#e4c77d" stroke-width="3"/></g>
+ <g id="star"><path d="m0-9 2.5 6.5L9 0 2.5 2.5 0 9-2.5 2.5-9 0-2.5-2.5Z" fill="#f3d587"/></g>
+</defs>
+<rect x="1" y="1" width="1098" height="258" rx="14" fill="url(#sky)"/>
+<rect x="1" y="1" width="1098" height="258" rx="14" fill="url(#snow)"/>
+<circle cx="755" cy="62" r="26" fill="#eae3bb"/><circle cx="765" cy="54" r="25" fill="#214b40"/>
+<g fill="#345b49"><path d="m81 45-70 155h140ZM204 33 129 206h150ZM360 70l-70 136h140ZM876 42l-80 166h160ZM1024 38l-77 166h154Z"/></g>
+<path d="M1 220Q140 177 286 207T566 203 814 207 1099 195v51q0 13-14 13H15Q1 259 1 246Z" fill="#e2e8d8"/>
+<path d="M1 245q160-41 310-15t283-2 258 8 247-16v26q0 13-14 13H15Q1 259 1 245Z" fill="#f4f2e6"/>
+<!-- A warmly lit cabin, waiting at the end of the trail. -->
+<circle cx="304" cy="164" r="110" fill="url(#glow)"/>
+<path d="M219 126h177v97H219z" fill="#a35943"/><path d="M229 145h157M229 164h157M229 184h157M229 204h157" stroke="#824635" stroke-width="3"/>
+<path d="M355 67h20v49h-20z" fill="#a35943"/><path d="M351 66h28v8h-28z" fill="#efeddb"/>
+<path d="M365 54q-14-9 1-16t0-18" stroke="#cad4c2" stroke-width="6" stroke-linecap="round" opacity=".4"/>
+<path d="m199 133 108-78 109 78Z" fill="#edf0e0"/><path d="m211 132 96-65 96 65Z" fill="#e2e7d6"/><path d="m205 137 102-70 102 70" stroke="#603f32" stroke-width="8" stroke-linejoin="round"/>
+<path d="M289 165q18-18 36 0v58h-36Z" fill="#573e31"/><circle cx="317" cy="197" r="2" fill="#efc76c"/>
+<g fill="#f9d183" stroke="#f0d9ab" stroke-width="4"><path d="M237 153h32v37h-32zM345 153h32v37h-32z"/></g><path d="M253 154v35m-15-18h31m92-17v35m-15-18h31" stroke="#9c6a43" stroke-width="3"/>
+<circle cx="307" cy="172" r="10" stroke="#365c3d" stroke-width="6"/><path d="m307 179-8 6v-9Zm0 0 8 6v-9Z" fill="#cc6550"/>
+<path d="M216 137q91 27 182 0" stroke="#244d36" stroke-width="6"/>
+<g fill="#f9d68a"><circle cx="229" cy="142" r="3"/><circle cx="255" cy="148" r="3"/><circle cx="281" cy="151" r="3"/><circle cx="308" cy="153" r="3"/><circle cx="335" cy="151" r="3"/><circle cx="361" cy="148" r="3"/><circle cx="387" cy="141" r="3"/></g>
+<path d="M291 226q30 6 62 34" stroke="#d3d8c5" stroke-width="17"/>
+<!-- The Christmas tree, with a ribbon of lights and wrapped gifts. -->
+<use href="#fir" transform="translate(880 224) scale(1.18)"/>
+<path d="M861 95q21 13 40 7m-61 32q42 20 82 10m-97 33q55 24 112 8" stroke="#c5aa64" stroke-width="2"/>
+<g fill="#f7db8c"><circle cx="864" cy="97" r="3"/><circle cx="888" cy="104" r="3"/><circle cx="846" cy="137" r="3"/><circle cx="878" cy="147" r="3"/><circle cx="910" cy="147" r="3"/><circle cx="833" cy="181" r="3"/><circle cx="864" cy="191" r="3"/><circle cx="897" cy="193" r="3"/><circle cx="927" cy="188" r="3"/></g>
+<g fill="#c66a54"><circle cx="870" cy="122" r="5"/><circle cx="900" cy="171" r="5"/><circle cx="850" cy="164" r="5"/><circle cx="878" cy="208" r="5"/><circle cx="923" cy="207" r="5"/></g>
+<use href="#star" transform="translate(880 30) scale(1.4)"/>
+<use href="#present" transform="translate(808 218)" color="#ae4e3d"/><use href="#present" transform="translate(915 222) scale(1.2)" color="#bf944d"/><use href="#present" transform="translate(847 232) scale(.8)" color="#72917b"/>
+<use href="#fir" transform="translate(123 226) scale(.86)"/><use href="#fir" transform="translate(1013 231) scale(.78)"/>
+<!-- A tiny snowman and a delivery sign. -->
+<g transform="translate(463 220)"><circle cy="-8" r="17" fill="#f5f0de"/><circle cy="-32" r="12" fill="#f5f0de"/><path d="M-15-42h30M-9-43v-13H8v13" stroke="#293e34" stroke-width="5"/><path d="M-11-22h23m-4 0v17" stroke="#b95140" stroke-width="5"/><circle cx="-4" cy="-34" r="1.5" fill="#334f43"/><path d="m0-30 11 3-11 1" fill="#ce8e4d"/><circle cy="-10" r="1.5" fill="#334f43"/><circle cy="-3" r="1.5" fill="#334f43"/><path d="m-15-11-12-9m43 8 12-10" stroke="#7c6952" stroke-width="2"/></g>
+<g transform="translate(646 203) rotate(-5)"><path d="M0 0v33" stroke="#8b7050" stroke-width="5"/><path d="M-47-21h89l12 14L42 7h-89Z" fill="#f0e7cc"/><text x="0" y="-3" text-anchor="middle" fill="#944b3c" font-family="Georgia,serif" font-size="11" letter-spacing="1">CHRISTMAS EVE</text></g>
+<g stroke="#d0d8c7" stroke-width="3" stroke-linecap="round"><path d="m534 236 3 1m13-8 3 1m14 8 3 1m15-8 3 1m13 8 3 1"/></g>
+<!-- An overhead strand of warm fairy lights. -->
+<path d="M1 7q275 65 550 0 275 65 548 0" stroke="#79866b" stroke-width="2"/>
+<g fill="#ffe0a0" stroke="#cbb778" stroke-width="1"><ellipse cx="59" cy="23" rx="3" ry="5"/><ellipse cx="126" cy="33" rx="3" ry="5"/><ellipse cx="193" cy="40" rx="3" ry="5"/><ellipse cx="260" cy="43" rx="3" ry="5"/><ellipse cx="327" cy="41" rx="3" ry="5"/><ellipse cx="394" cy="35" rx="3" ry="5"/><ellipse cx="461" cy="25" rx="3" ry="5"/><ellipse cx="528" cy="15" rx="3" ry="5"/><ellipse cx="595" cy="21" rx="3" ry="5"/><ellipse cx="662" cy="32" rx="3" ry="5"/><ellipse cx="729" cy="39" rx="3" ry="5"/><ellipse cx="796" cy="43" rx="3" ry="5"/><ellipse cx="863" cy="42" rx="3" ry="5"/><ellipse cx="930" cy="37" rx="3" ry="5"/><ellipse cx="997" cy="28" rx="3" ry="5"/><ellipse cx="1064" cy="17" rx="3" ry="5"/></g>
+</svg>
